@@ -38,20 +38,19 @@ Get the latest official Windows build from the [Releases](https://github.com/cha
 - Create **Desktop** and **Steam** shortcuts with one click
 - Built-in **Windows Prerequisites** runner for common game runtimes
 
-### Multi-Source Catalogue
+### Catalogue & Discovery
 
-- Browse **13,000+ indexed releases** across FitGirl, DODI, and OnlineFix alongside live SteamRIP & SteamUnlocked feeds
-- Add your own **Custom JSON Sources** from Settings
+- Browse a rich indexed game catalogue with smart metadata enrichment
+- Add and sync your own **Custom JSON Sources** from Settings
 - Instant typeahead search (`Ctrl+K`) with search history and trending suggestions
 - View **ProtonDB** compatibility ratings, **HLTB** completion estimates, and **User Reviews** directly on game pages
 
-### Downloads & Debrid
+### Downloads & Accelerators
 
-- **16x Parallel Aria2 Engine** for high-speed torrent and HTTP downloads with live bandwidth telemetry, pause/resume, and seeding controls
-- Live **ngosang/trackerslist** injection and automatic stall detection
-- Direct hoster link resolution for **GoFile**, **Pixeldrain**, **MediaFire**, **FuckingFast**, **VikingFile**, and **Datanodes**
+- **16x Parallel Aria2 Engine** for high-speed segmented downloads with live bandwidth telemetry, pause/resume, and queue controls
+- Direct download resolution for supported cloud file hosters
 - Built-in **Debrid Accelerators**: **Real-Debrid**, **AllDebrid**, **TorBox**, and **Premiumize**
-- Automated **7-Zip** extraction, repack installer folder-watch detection, and post-download power actions (Shutdown / Sleep / Close)
+- Automated **7-Zip** extraction, smart executable/installer detection, and post-download power actions (Shutdown / Sleep / Close)
 
 ### Saves, Updates & Social
 
